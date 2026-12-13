@@ -3,13 +3,15 @@
 
 This directory contains account registration proofs submitted by participants for the Contributor Challenge.
 
+
 ## Submission Instructions
 
 - Create an account on [Abekus.ai](https://abekus.ai/).
-- Capture a screenshot of your successful registration or Abekus profile.
+- Capture a screenshot of your Abekus dashboard or profile.
 - Name your screenshot using your GitHub username.
 - Upload the screenshot to this directory through a Pull Request.
 - Reference Issue #1 in your Pull Request.
+
 
 ## File Naming Convention
 
