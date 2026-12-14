@@ -31,13 +31,18 @@ References #NUMBER
 - **Task / Course Name:**
 - **Description of Completed Work:**
 
+
 ## 📊 Abekus Course Progress
 
 <!-- Fill this section only for course progress submissions. -->
 
 - **Course Name:**
+- **Course Link:**
 - **Current Completion Percentage:**
 - **Previously Rewarded Completion Percentage:**
+
+<!-- Both the direct course link and the progress screenshot are mandatory for course progress submissions. -->
+
 
 ## 📸 Proof of Completion
 
