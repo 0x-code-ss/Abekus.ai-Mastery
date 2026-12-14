@@ -10,14 +10,20 @@
 
 References #NUMBER
 
+
 ## 🎯 Submission Type
 
 <!-- Select the applicable challenge. -->
 
 - [ ] Contributor Challenge (#1)
-- [ ] Daily DSA Challenge (#2)
-- [ ] Daily Development Challenge (#3)
-- [ ] Abekus Course Progress Challenge (#4)
+- [ ] Daily DSA Challenge (#28)
+- [ ] Daily Development Challenge (#29)
+- [ ] Abekus Course Progress Challenge (#30)
+  - [ ] 25% Course Completion (#31)
+  - [ ] 50% Course Completion (#32)
+  - [ ] 75% Course Completion (#33)
+  - [ ] 100% Course Completion (#34)
+
 
 ## 📝 Submission Details
 
